@@ -1,1 +1,2 @@
-# my-project-
+#notes-practice
+учебный заметки
